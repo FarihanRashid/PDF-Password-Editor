@@ -28,3 +28,6 @@ This folder contains a simple script to remove PDF restrictions using a local Py
 - The virtual environment stays inside the `.env` folder.
 - Deleting `.env` removes the installed packages and Python environment.
 - This setup does not affect system Python or global packages.
+
+## Folder mode
+`python unlock.py FOLDER [--recursive]` saves an unlocked copy of every PDF in the folder (files named *_unlocked are skipped; anything that is not really a PDF is refused). It prints a summary at the end. Passwords are never guessed.
